@@ -6,7 +6,11 @@
 // For installation, upgrading, documentations, and tutorials, check out our website!
 // https://ez-robotics.github.io/EZ-Template/
 /////
-
+// Be skeptical of ts below, may cause issues and should be removed if such 
+int main() {
+	video::startThread();
+	video::keybindVideos();
+// kk its allg now from below here
 // Chassis constructor
 ez::Drive chassis(
     // These are your drive motors, the first motor is used for sensing!
