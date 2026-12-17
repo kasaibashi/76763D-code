@@ -49,12 +49,15 @@
 
 
 // Look out for this shit, just incase it fucks the code ( dis is for visuals )
+
 // A global instance of vex::brain used for printing to the V5 brain screen
 extern vex::brain       Brain;
 
 // define your global instances of motors and other devices here
 extern vex::controller Controller1;
-
+// more visual shit
+#include "Videos/video-main.h"
+// ok no more this da end
 
 /**
  * If you find doing pros::Motor() to be tedious and you'd prefer just to do
