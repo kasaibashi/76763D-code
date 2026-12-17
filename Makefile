@@ -1,5 +1,10 @@
 ################################################################################
 ######################### User configurable parameters #########################
+# idk display shit
+SRC_C += $(wildcard src/*/*.cpp) 
+SRC_C += $(wildcard src/*/*.c)
+SRC_C += $(wildcard src/*/*/*.cpp) 
+SRC_C += $(wildcard src/*/*/*.c)
 # filename extensions
 CEXTS:=c
 ASMEXTS:=s S
