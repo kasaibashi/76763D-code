@@ -48,6 +48,14 @@
 #include "subsystems.hpp"
 
 
+// Look out for this shit, just incase it fucks the code ( dis is for visuals )
+// A global instance of vex::brain used for printing to the V5 brain screen
+extern vex::brain       Brain;
+
+// define your global instances of motors and other devices here
+extern vex::controller Controller1;
+
+
 /**
  * If you find doing pros::Motor() to be tedious and you'd prefer just to do
  * Motor, you can use the namespace with the following commented out line.
