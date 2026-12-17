@@ -18,3 +18,5 @@ extern VideoInfo ningning1;
 extern VideoInfo ningning2;
 extern VideoInfo ningning3;
 
+extern VideoInfo SuperSonicStyle;
+extern VideoInfo FightDaPowah;
