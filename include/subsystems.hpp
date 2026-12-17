@@ -6,9 +6,9 @@
 extern Drive chassis;
 
 // Your motors, sensors, etc. should go here.  Below are examples
-inline pros::MotorGroup cascade({11, -12});
-inline pros::Motor bansheeRotate(10);
-inline pros::Motor bansheeClaw(9);
+inline pros::MotorGroup cascade({9, -10});
+inline pros::Motor bansheeRotate(12);
+inline pros::Motor bansheeClaw(11);
 inline pros::Motor intake(13); 
 //inline void set_bansh(int input) {
 //    bansheeRotate.move(input);
